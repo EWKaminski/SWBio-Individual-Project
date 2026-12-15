@@ -2,7 +2,7 @@
 
 ## Data Source
 
-Data from by **North Temperate Lakes Long-Term Ecological Research** https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-ntl.35.33
+Data from **North Temperate Lakes Long-Term Ecological Research** https://portal.edirepository.org/nis/mapbrowse?packageid=knb-lter-ntl.35.33
 
 # Abbreviations in Data 
 
