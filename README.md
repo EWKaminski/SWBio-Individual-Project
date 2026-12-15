@@ -37,8 +37,8 @@ Code is annotated to guide the reader through it and with basic result intrepret
 
 # What is in the Repository #
 
-Python Code intended for JupyterLab Notebook: IndividualProjectCode_ab26554_2998068.ipynb
-Data for the code: ntl35_v6.csv
+Python Code intended for JupyterLab Notebook: IndividualProjectCode_ab26554_2998068.ipynb <br>
+Data for the code: ntl35_v6.csv <br>
 
 ## Limitations ##
 
