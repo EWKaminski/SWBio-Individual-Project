@@ -35,6 +35,11 @@ Data from **North Temperate Lakes Long-Term Ecological Research** https://portal
 
 Code is annotated to guide the reader through it and with basic result intrepretations and justifications 
 
+# What is in the Repository #
+
+Python Code intended for JupyterLab Notebook: IndividualProjectCode_ab26554_2998068.ipynb
+Data for the code: ntl35_v6.csv
+
 ## Limitations ##
 
 The variables are highly confouded and its hard to get a full story with just the limited number of variables
