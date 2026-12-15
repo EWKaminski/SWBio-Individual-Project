@@ -20,12 +20,12 @@ Data from **North Temperate Lakes Long-Term Ecological Research** https://portal
 
 | Abbreviation | Meaning                   |
 | ------------ | ------------------------- |
-| `chlor`      | Chlorophyll concentration |
-| `phaeo`      | Phaeophytin concentration |
-| `depth`      | Sampling depth (m)        |
-| `year4`      | Sampling year (4 digit)   |
-| `daynum`     | Day of year of sampling   |
-| `lakeid`     | Lake identity             |
+| chlor      | Chlorophyll concentration |
+| phaeo      | Phaeophytin concentration |
+| depth      | Sampling depth (m)        |
+| year4     | Sampling year (4 digit)   |
+| daynum     | Day of year of sampling   |
+| lakeid     | Lake identity             |
 
 # What The Code Does #
 
